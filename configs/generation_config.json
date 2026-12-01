@@ -1,0 +1,22 @@
+{
+  "generator": {
+    "model": "reina20xx/quri-rag-sft-20261111-001",
+    "revision": "19ce2c565fda0090579389d0897b91afc78e5060",
+    "max_new_tokens": 1024,
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "max_model_len": 8192,
+    "gpu_memory_utilization": 0.5,
+    "dtype": "float16",
+    "enforce_eager": true,
+    "enable_thinking": false,
+    "use_structured_outputs": true,
+    "text_only": true
+  },
+  "seed": 42,
+  "batch_size": 4
+}

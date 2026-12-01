@@ -1,0 +1,102 @@
+{
+  "version": "pair16-official-trial-v1",
+  "code_sha256": "27f68ac7ab124d47bb8d95a8061659cf440275a443431cf32d04c4dae5e1a29d",
+  "corpus": [
+    "bumbuboon/llm-course-final-2026",
+    "e8041a0494e1583fac9eac42699df44619cf84a3"
+  ],
+  "answer_model": [
+    "reina20xx/quri-rag-sft-20261111-001",
+    "19ce2c565fda0090579389d0897b91afc78e5060"
+  ],
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.13.1",
+    "vllm": "0.26.0+cu129",
+    "numpy": "2.0.2"
+  },
+  "pair": {
+    "version": "pair-selection-v1",
+    "shortlist": 10,
+    "anchors": 3,
+    "max_length": 2048,
+    "batch_size": 2,
+    "per_title_cap": 2,
+    "score": "mean of A-B and B-A",
+    "fallback": "baseline09"
+  },
+  "coverage": {
+    "source_quota": 8,
+    "context_top_k": 6,
+    "seed_anchors": 3,
+    "branch_anchors": 2,
+    "seed_weight": 1.25,
+    "per_title_cap": 2,
+    "input_token_budget": 7040
+  },
+  "twohop": {
+    "model": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "seed": 42,
+    "max_model_len": 4096,
+    "max_new_tokens": 192,
+    "batch_size": 4,
+    "max_queries": 2,
+    "max_query_chars": 180,
+    "seed_contexts": 4,
+    "followup_candidates": 40,
+    "ranked_keep": 12,
+    "seed_anchors": 2,
+    "per_title_cap": 2,
+    "worker_timeout_seconds": 3600,
+    "prompt_version": "twohop-v1"
+  },
+  "retrievers": [
+    "bm25",
+    "ruri",
+    "qwen"
+  ],
+  "reranker": {
+    "model": "cl-nagoya/ruri-v3-reranker-310m",
+    "revision": "2c23c61a90583f0348880a2ffb2d7fd29e2d14f1",
+    "kind": "cross_encoder",
+    "max_length": 1024,
+    "batch_size": 4
+  },
+  "embeddings": {
+    "ruri": {
+      "model": "cl-nagoya/ruri-v3-310m",
+      "revision": "18b60fb8c2b9df296fb4212bb7d23ef94e579cd3",
+      "query_prefix": "検索クエリ: ",
+      "pooling": "mean",
+      "normalize": true,
+      "max_length": 8192,
+      "trust_remote_code": false
+    },
+    "qwen": {
+      "model": "Qwen/Qwen3-Embedding-0.6B",
+      "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery: ",
+      "pooling": "last",
+      "normalize": true,
+      "max_length": 8192,
+      "trust_remote_code": false
+    }
+  },
+  "top_k": {
+    "bm25": 200,
+    "ruri": 200,
+    "bge": 100,
+    "qwen": 200
+  },
+  "rrf_k": 60,
+  "rerank_candidates": 100,
+  "context_top_k": 6,
+  "bm25": [
+    "bm25-sudachi-c",
+    1.2,
+    0.75
+  ],
+  "source16_sha256": "2e31f4f778e038da44ce100f59b59d9fb25453c31463dd17e0f4caa7b3e771ba",
+  "source09_sha256": "b36c499ddc287416ef82aa27ec0c2b14432557e77ae654b9326dba4ff967f8c9"
+}

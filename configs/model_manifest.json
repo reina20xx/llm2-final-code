@@ -1,0 +1,9 @@
+{
+  "model": "reina20xx/quri-rag-sft-20261111-001",
+  "revision": "19ce2c565fda0090579389d0897b91afc78e5060",
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "candidate_gate_passed": true,
+  "tensor_schema_sha256": "5c93d16e5c9d76e82a6ec8bf72bc14ac90d6f2dae349eb68e0b56f512bed127d",
+  "architecture_preserved": true
+}
