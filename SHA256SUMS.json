@@ -1,0 +1,38 @@
+[
+  {
+    "path": "notebooks/22_pair_submission.ipynb",
+    "sha256": "c0172939c5c0c9893da9fe454fe6b83e23807ba3615cd31247828755ebe483c9"
+  },
+  {
+    "path": "notebooks/08_train_rag_sft_v3.ipynb",
+    "sha256": "16423f114bedb936ee16ca7b727a591a1b623ce7fe5036ddda7fac2c37608621"
+  },
+  {
+    "path": "recovery/08_train2_resume_v2.py",
+    "sha256": "a6da7b4b79856c08b8ff1f367b8a3a7fe9dd31b968e4195e5405379b5b8d1864"
+  },
+  {
+    "path": "recovery/08_train3_resume_v3.py",
+    "sha256": "0b80dd7ca4edb1b20a4d0d33f13c05a6376c3a1a0b97b86e5a3b7f94571684ee"
+  },
+  {
+    "path": "configs/model_manifest.json",
+    "sha256": "c3cf242818d1bba2c668a97fea99f463307300043383105f571e6a6c59a0b230"
+  },
+  {
+    "path": "configs/source_lock.json",
+    "sha256": "a0f59836212c9ee082ae63223462352cd9ce57a6ba5d4ee7098a5b65d08d1e59"
+  },
+  {
+    "path": "configs/training_config.json",
+    "sha256": "4ddadb0f7ee13faf83d7263a2217d73cdd9afc936d24676ce840fa4494ae6939"
+  },
+  {
+    "path": "configs/generation_config.json",
+    "sha256": "bfc9db5c38140233c70b53bd81d223e78adc8f2d99bb4d86c9140ffd2d4202f1"
+  },
+  {
+    "path": "configs/retrieval_config.json",
+    "sha256": "fd4524bad5b9f15c928c181a876250326fc223f345d96fb9b5e20ee66da38337"
+  }
+]
